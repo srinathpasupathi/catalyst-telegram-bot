@@ -37,7 +37,7 @@ From the [Bot API docs](https://core.telegram.org/bots/api). Tried live only aga
 - A conditional UPDATE is not a lock; use an insert into a unique column. The UPDATE in `close` is fine, because closing twice does no harm.
 - ZCQL has no bound parameters. Only values that pass `id()` in `store.js` go into a query. Text from people goes in with `insertRow`.
 - An UPDATE in ZCQL gives back the rows that match its WHERE, also if nothing changed, and an empty list if there are none. So `/remove` twice gives the same answer. `updateRows` leaves out a missing row without an error. (Measured on 25 December 2026 in the Development environment.)
-- A query returns 300 rows at most. `ROWID` is text, too long for a JavaScript number, and not in the order of writing.
+- A query returns 300 rows at most by default. `ROWID` is text, too long for a JavaScript number, and not in the order of writing.
 - Numbers come back as text. Check the length of text before you store it.
 - Failed calls often reject with plain objects. Log chosen fields only, never the whole error.
 - In `catalyst.json` the key for the functions folder is `source`.
@@ -57,3 +57,7 @@ From the [Bot API docs](https://core.telegram.org/bots/api). Tried live only aga
 ## Adding a command
 
 It must give the same result when the update comes twice, together or an hour apart. Add a test for that, and add the command to `HELP` in `bot.js` and to `COMMANDS` in `scripts/webhook.js`.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).

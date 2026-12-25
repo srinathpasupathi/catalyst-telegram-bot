@@ -153,6 +153,10 @@ Commands are in `lib/bot.js`, the table is in `lib/store.js`, and the command me
 - You need exact shares, several currencies or receipts. Use an app made for that.
 - The bot must react to every message in busy groups, or send news to many people. That needs a queue and Telegram's limits in mind.
 
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
+
 ## Related examples
 
 - [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): add API keys and rate limits to an API
