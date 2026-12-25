@@ -153,6 +153,15 @@ Commands are in `lib/bot.js`, the table is in `lib/store.js`, and the command me
 - You need exact shares, several currencies or receipts. Use an app made for that.
 - The bot must react to every message in busy groups, or send news to many people. That needs a queue and Telegram's limits in mind.
 
+## Related examples
+
+- [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): add API keys and rate limits to an API
+- [catalyst-audit-log](https://github.com/srinathpasupathi/catalyst-audit-log): record who did what, and notice later changes
+- [catalyst-calendar-feed](https://github.com/srinathpasupathi/catalyst-calendar-feed): publish events that people subscribe to in their calendar
+- [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat): get an alert when a scheduled job did not run
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
+
 ## License
 
 MIT
