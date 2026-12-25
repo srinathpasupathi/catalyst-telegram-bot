@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["expense_bot"],
+    "ignore": [],
+    "source": "functions"
+  }
+}

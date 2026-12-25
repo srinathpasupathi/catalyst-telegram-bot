@@ -1,0 +1,16 @@
+{
+  "deployment": {
+    "name": "expense_bot",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "TELEGRAM_BOT_TOKEN": "replace-me",
+      "TELEGRAM_BOT_USERNAME": "replace_me_bot",
+      "TELEGRAM_WEBHOOK_SECRET": "replace-me",
+      "ALLOWED_CHAT_IDS": ""
+    }
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}

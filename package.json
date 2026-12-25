@@ -1,0 +1,12 @@
+{
+  "name": "catalyst-telegram-bot",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/expense_bot",
+    "test": "node --test test/*.test.js",
+    "webhook": "node scripts/webhook.js"
+  }
+}
