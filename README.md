@@ -86,7 +86,7 @@ You need Node.js 22 or later, a Catalyst project and the CLI (`npm install -g zc
    | `TELEGRAM_WEBHOOK_SECRET` | A long random value, for example from `openssl rand -hex 32` |
    | `ALLOWED_CHAT_IDS` | Leave it empty for now |
 
-5. **Deploy.** `init` keeps the function in `catalyst.json`. If the deploy stops with "socket hang up", run it again.
+5. **Deploy.** `init` keeps the function in `catalyst.json`. If the deploy stops with "socket hang up", run it again. The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
 
    ```bash
    catalyst init --org YOUR_ORG_ID -p YOUR_PROJECT_ID -ni
